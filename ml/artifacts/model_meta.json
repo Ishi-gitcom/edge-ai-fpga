@@ -1,0 +1,18 @@
+{
+  "classes": [
+    "BPSK",
+    "QPSK",
+    "16-QAM"
+  ],
+  "conv1_weight_shape": [
+    8,
+    2,
+    4
+  ],
+  "input_shape": [
+    20,
+    2,
+    64
+  ],
+  "bit_width": 8
+}

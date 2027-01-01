@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+sim/sim_build/
+sim/*.vcd
+system/obj_dir/
+system/*.so
